@@ -10,6 +10,8 @@ export interface GridState {
   height: number;
   /** 1 = wall, 0 = open. */
   grid: Uint8Array;
+  /** 1 = hazard, 0 = none. */
+  hazards: Uint8Array;
   start: Pos;
   end: Pos;
   player: Pos;
@@ -43,6 +45,7 @@ export function createGrid(maze: Maze): GridState {
     width: maze.width,
     height: maze.height,
     grid: new Uint8Array(maze.grid),
+    hazards: new Uint8Array(maze.width * maze.height),
     start: { ...maze.start },
     end: { ...maze.end },
     player: { ...maze.start },

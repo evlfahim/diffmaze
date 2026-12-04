@@ -32,7 +32,7 @@ Core in src/core (pure TypeScript, no DOM): export createGame, applyDiff, move, 
 - [x] 1. Scaffold project: npm create vite@latest . -- --template vanilla-ts; add vitest and scripts for dev/test/build
 - [x] 2. Add seeded RNG and maze generator in src/core/maze.ts; unit test deterministic generation for fixed seed
 - [x] 3. Implement grid model and movement rules in src/core/grid.ts; unit test bounds, walls, and win detection
-- [ ] 4. Implement diff engine in src/core/diff.ts: generate wall/path/hazard changes, apply them, and return changed cells plus revealed cells
+- [x] 4. Implement diff engine in src/core/diff.ts: generate wall/path/hazard changes, apply them, and return changed cells plus revealed cells
 - [ ] 5. Add hidden-path reveal and fog-of-war state in src/core/state.ts; unit test that diffs reveal only newly opened corridors
 - [ ] 6. Implement forced rerouting: when current path is blocked, mark reroute required and require a valid next move
 - [ ] 7. Add adaptive difficulty in src/core/difficulty.ts from time, wrong turns, dead ends, path length, and reroutes; unit test thresholds
