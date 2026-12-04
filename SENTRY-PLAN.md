@@ -40,4 +40,4 @@ Core in src/core (pure TypeScript, no DOM): export createGame, applyDiff, move, 
 - [x] 9. Build browser UI in src/ui: canvas/grid renderer, HUD, seed/restart controls, diff event feed, and keyboard/touch input
 - [x] 10. Wire UI to core through a small adapter in src/ui/app.ts; keep all game rules in src/core
 - [x] 11. Add integration tests for a full seeded run: generate, move, apply diff, reroute, solve
-- [ ] 12. Write README.md with how to run locally, how to test, how to build, and how to turn the core into a plugin
+- [x] 12. Write README.md with how to run locally, how to test, how to build, and how to turn the core into a plugin
