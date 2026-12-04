@@ -1,0 +1,1 @@
+- 2026-12-04 06:13 Step 1 done: Scaffolded DiffMaze with Vite vanilla-ts template (installed into /work/diffmaze, scaffold subfolder removed), replaced boilerplate with a minimal DiffMaze entry, added vitest with test/test:watch scripts, verified npm test (vitest run) and npm run build (tsc && vite build) both pass. .gitignore kept as-is; dist/ and node_modules/ ignored.
