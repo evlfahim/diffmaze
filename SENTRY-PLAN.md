@@ -37,7 +37,7 @@ Core in src/core (pure TypeScript, no DOM): export createGame, applyDiff, move, 
 - [x] 6. Implement forced rerouting: when current path is blocked, mark reroute required and require a valid next move
 - [x] 7. Add adaptive difficulty in src/core/difficulty.ts from time, wrong turns, dead ends, path length, and reroutes; unit test thresholds
 - [x] 8. Add BFS/A* hint solver in src/core/solver.ts; unit test hint validity against current grid
-- [ ] 9. Build browser UI in src/ui: canvas/grid renderer, HUD, seed/restart controls, diff event feed, and keyboard/touch input
+- [x] 9. Build browser UI in src/ui: canvas/grid renderer, HUD, seed/restart controls, diff event feed, and keyboard/touch input
 - [ ] 10. Wire UI to core through a small adapter in src/ui/app.ts; keep all game rules in src/core
 - [ ] 11. Add integration tests for a full seeded run: generate, move, apply diff, reroute, solve
 - [ ] 12. Write README.md with how to run locally, how to test, how to build, and how to turn the core into a plugin
