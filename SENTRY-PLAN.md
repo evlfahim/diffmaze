@@ -29,7 +29,7 @@ TypeScript + Vite + plain HTML/CSS, Node test runner (vitest), no paid services
 Core in src/core (pure TypeScript, no DOM): export createGame, applyDiff, move, getHint, getStats. UI in src/ui imports the core. To wrap as a plugin, publish src/core as an ESM package and provide a thin adapter (browser, Electron, or game engine) that renders state and forwards input; keep rendering and input outside the core.
 
 ## Steps
-- [ ] 1. Scaffold project: npm create vite@latest . -- --template vanilla-ts; add vitest and scripts for dev/test/build
+- [x] 1. Scaffold project: npm create vite@latest . -- --template vanilla-ts; add vitest and scripts for dev/test/build
 - [ ] 2. Add seeded RNG and maze generator in src/core/maze.ts; unit test deterministic generation for fixed seed
 - [ ] 3. Implement grid model and movement rules in src/core/grid.ts; unit test bounds, walls, and win detection
 - [ ] 4. Implement diff engine in src/core/diff.ts: generate wall/path/hazard changes, apply them, and return changed cells plus revealed cells
